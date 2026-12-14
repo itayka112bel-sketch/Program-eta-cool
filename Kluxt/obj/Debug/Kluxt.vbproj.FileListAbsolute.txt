@@ -1,0 +1,12 @@
+C:\Users\itayk\source\repos\Kluxt\bin\Debug\Kluxt.exe.config
+C:\Users\itayk\source\repos\Kluxt\bin\Debug\Kluxt.exe
+C:\Users\itayk\source\repos\Kluxt\bin\Debug\Kluxt.pdb
+C:\Users\itayk\source\repos\Kluxt\bin\Debug\Kluxt.xml
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.vbproj.AssemblyReference.cache
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.Form1.resources
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.Resources.resources
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.vbproj.GenerateResource.cache
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.vbproj.CoreCompileInputs.cache
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.exe
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.xml
+C:\Users\itayk\source\repos\Kluxt\obj\Debug\Kluxt.pdb
